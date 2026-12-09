@@ -1,0 +1,10 @@
+UA Plates Simulator | A-Chassis 1.7.2 modified source snapshot
+Export date: 2026-12-09. Includes the RC8 momentary handbrake and RC5 mobile joystick changes.
+Upstream: https://github.com/lisphm/A-Chassis/tree/v1.7.2-stable
+License: Mozilla Public License 2.0 (LICENSE). The exported A-Chassis code is available under MPL-2.0; original notices are preserved.
+
+Contents: six vehicle folders, each with 13 Luau sources, in their original relative Roblox instance paths. The .luau filenames are suffixed with .server or .client for Script or LocalScript respectively; ModuleScript files use .luau. The manifest maps every file to its exact Roblox instance path and class. All source text is preserved as exported, with no executable modifications made during packaging. The original source includes contributions from upstream authors and local tuning, UI, telemetry and input changes. The model variant stores the same code in inert StringValues (read the Value property); it is not a drivable vehicle or an executable installer.
+
+This snapshot does not contain car meshes, texture or sound files, private asset audit, economy, garage, admin tools, or the complete Roblox game. Asset references in upstream code do not grant rights to the referenced assets. Third-party model credits are in THIRD_PARTY_NOTICES.txt (THIRD_PARTY_NOTICES StringValue in Roblox); the original model URLs and CC BY 4.0 attribution details are listed there, with the VAZ license link confirmed by the project owner. This is not a claim that all game assets are cleared.
+
+The snapshot covers A-Chassis Tune subtrees only. Before distributing an updated game, check any other files containing MPL-covered code and ensure the corresponding source remains available to recipients. Keep original copyright and license notices and provide the full license. If distributing via a platform, ensure its terms allow recipients to exercise MPL rights without extra restrictions; if not, use a compliant alternative. The archive is a source snapshot, not a standalone runnable project.

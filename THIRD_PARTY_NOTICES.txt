@@ -1,0 +1,39 @@
+UA PLATES SIMULATOR — THIRD-PARTY NOTICES
+RC9 / updated 2026-12-09
+
+Vehicle model attributions (retain original credits and notices):
+
+Davon Lano — “Daewoo Lanos 5-door” by ORO_POPROSTU (@oro_poprostu)
+Source: https://sketchfab.com/3d-models/daewoo-lanos-5-door-f7d2a1ba5e7d49a0aedf5374cc724b83
+License: Creative Commons Attribution (CC BY 4.0, verified in original downloaded GLB metadata). https://creativecommons.org/licenses/by/4.0/
+
+VAZ-2107 — “Old Car - VAZ 2107” by Arkady Gribachev (@prephonat)
+Source: https://sketchfab.com/3d-models/old-car-vaz-2107-91270dab9d1a47c7ba7ffaaf8c8b0beb
+License: Creative Commons Attribution 4.0 (CC BY 4.0; license link confirmed by project owner on 2026-12-09). https://creativecommons.org/licenses/by/4.0/
+
+Volter GT4 — “Volkswagen Golf IV” by Fratzica
+Source: https://sketchfab.com/3d-models/volkswagen-golf-iv-3e40ac80ec044394999715a18e2dbe33
+License: Creative Commons Attribution 4.0 (CC BY 4.0), verified in original downloaded GLB metadata. https://creativecommons.org/licenses/by/4.0/
+
+Brenner S5 E39 — “2003 BMW M5 (E39)” by DisneyCars (@supercarmodels)
+Source: https://sketchfab.com/3d-models/2003-bmw-m5-e39-ee681faa74b349148ad12f6dab644fe8
+License: Creative Commons Attribution (CC BY 4.0, verified in original downloaded GLB metadata). https://creativecommons.org/licenses/by/4.0/
+
+Meridan Atlas GX63 — Mercedes-Benz G63 AMG by Black Snow
+Source: https://sketchfab.com/3d-models/mersedes-benz-g63-amg-e5e2a1d2238048a1a494b3df983c16bb
+License: CC BY 4.0, verified in original downloaded GLB metadata. https://creativecommons.org/licenses/by/4.0/
+
+Torvello Avior — “Lamborghini Aventador” by Arion Digital (@andrewswihart)
+Source: https://sketchfab.com/3d-models/lamborghini-aventador-888e37a3641d4f7b94bc1a39396e2441
+License: Creative Commons Attribution (CC BY 4.0, verified in original downloaded GLB metadata). https://creativecommons.org/licenses/by/4.0/
+
+Changes: vehicle meshes/materials were adapted for Roblox, including resizing, optimization, placement, and where applicable fictional branding and texture/emblem modifications. These notices do not claim ownership of original models or automotive trademarks. This game is independent and is not endorsed by vehicle manufacturers. Model licenses do not necessarily grant trademark, design, or other third-party rights.
+
+A-Chassis 1.7.2 (stable) — A-Chassis contributors
+Upstream: https://github.com/lisphm/A-Chassis/tree/v1.7.2-stable
+License: Mozilla Public License 2.0. https://www.mozilla.org/en-US/MPL/2.0/
+Full license text included as LICENSE (or LICENSE StringValue in the Roblox model).
+Modifications: vehicle tuning, UI, mobile joystick, handbrake, and integration. Preserve all original copyright and license notices.
+Modified source: Uploaded to Roblox Creator Store as asset 83230946222468 (https://create.roblox.com/store/asset/83230946222468); Free public availability reported by project owner. Recipients retain their MPL-2.0 rights; a separate download should be provided if platform restrictions prevent exercising them. Provide the actual corresponding source of all distributed MPL-covered files, not just the upstream repository. See README. Only MPL-covered files need to be provided under MPL, not unrelated game source.
+
+Review status (2026-12-09): Five original GLB files (Lanos, Golf IV, BMW M5, G63, Aventador) explicitly contain CC BY 4.0, author, title and source metadata. The VAZ page identifies CC Attribution and the project owner confirms its license link is CC BY 4.0; the available VAZ GLTF is a Roblox export, not the original download. Keep original downloads and license evidence privately. The project owner reports that audio came from Roblox Creator Store and the map was generated for the game; individual third-party rights have not been independently verified. These notices do not guarantee rights in all underlying assets or automotive designs.

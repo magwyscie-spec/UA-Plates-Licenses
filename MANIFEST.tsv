@@ -1,0 +1,79 @@
+File	Car ID	Roblox instance path	Class	SHA256 (UTF-8 exported source)
+source/VAZ2107/A-Chassis Tune.luau	VAZ2107	A-Chassis Tune	ModuleScript	90ab1ef8f8cb77898a5d0f406859b9960f4a0815e7c9b257049971350ae1233e
+source/VAZ2107/A-Chassis Tune/Initialize.server.luau	VAZ2107	A-Chassis Tune/Initialize	Script	44fb217c217ccd1701c2fcbf6927031d461792737ea5730dbc2507759d5aad0b
+source/VAZ2107/A-Chassis Tune/Initialize/MiscWeld.luau	VAZ2107	A-Chassis Tune/Initialize/MiscWeld	ModuleScript	cffb99bd06bea6090dc769864f1bd04174413296d5906ea48f55435d9dff6e42
+source/VAZ2107/A-Chassis Tune/README.luau	VAZ2107	A-Chassis Tune/README	ModuleScript	d62faf1763caa6d957cca05596872831e80c09ee09c4eab6826441ffa11b7932
+source/VAZ2107/A-Chassis Tune/README/Units.luau	VAZ2107	A-Chassis Tune/README/Units	ModuleScript	8da061a9a480a769414ea663b8d32d705d0c5497a1be91599cf31b9bdd3505e1
+source/VAZ2107/A-Chassis Tune/README/CustomEngine.luau	VAZ2107	A-Chassis Tune/README/CustomEngine	ModuleScript	2b0f246225ad3efee7a8308c42e076d476ce39ea4c3eb1b02f5411b6fa5c4b74
+source/VAZ2107/A-Chassis Tune/A-Chassis Interface/Drive.client.luau	VAZ2107	A-Chassis Tune/A-Chassis Interface/Drive	LocalScript	bccb6bf363d00ba97362be55c261cc9cebc2735f6317fc6e555ca39a5481c174
+source/VAZ2107/A-Chassis Tune/Plugins/Aerodynamics.client.luau	VAZ2107	A-Chassis Tune/Plugins/Aerodynamics	LocalScript	acbb013e5b5aa253fba620eb4d29ce33bb7245204770c037fa361c2886c5db87
+source/VAZ2107/A-Chassis Tune/Plugins/Sounds.client.luau	VAZ2107	A-Chassis Tune/Plugins/Sounds	LocalScript	e0cd817c3e53c9be143214dd79618e05ea5c7d1c73644b5492c911965cfb3002
+source/VAZ2107/A-Chassis Tune/Plugins/Sounds/README.luau	VAZ2107	A-Chassis Tune/Plugins/Sounds/README	ModuleScript	b08f9c5d4285c47af68813d3d4d6fe86b158ea6c779f8ed7772f026ee3f5137e
+source/VAZ2107/A-Chassis Tune/Plugins/Sounds/Sounds/Server.server.luau	VAZ2107	A-Chassis Tune/Plugins/Sounds/Sounds/Server	Script	196f6f082600f5d5ddce33a7b0b7be33d8339bd3e27b5ed04181070455e6e4bf
+source/VAZ2107/A-Chassis Tune/Plugins/MSteer Camera/MSteerScript.client.luau	VAZ2107	A-Chassis Tune/Plugins/MSteer Camera/MSteerScript	LocalScript	fb782d4861c4e5b62b4ed7032e6dbff5a625fa48f37005b94af90320368e69e5
+source/VAZ2107/A-Chassis Tune/Plugins/Ignition/Ignition.client.luau	VAZ2107	A-Chassis Tune/Plugins/Ignition/Ignition	LocalScript	a87b0ba5f61ef24e34754eff7a3d0a0fce23fd1bad65c66462a0acdb1c4228e3
+source/Lanos/A-Chassis Tune.luau	Lanos	A-Chassis Tune	ModuleScript	21aa0743a56df77ae2c5f6d10999f4390565182ad784091d187d3093762e7446
+source/Lanos/A-Chassis Tune/Initialize.server.luau	Lanos	A-Chassis Tune/Initialize	Script	44fb217c217ccd1701c2fcbf6927031d461792737ea5730dbc2507759d5aad0b
+source/Lanos/A-Chassis Tune/Initialize/MiscWeld.luau	Lanos	A-Chassis Tune/Initialize/MiscWeld	ModuleScript	cffb99bd06bea6090dc769864f1bd04174413296d5906ea48f55435d9dff6e42
+source/Lanos/A-Chassis Tune/README.luau	Lanos	A-Chassis Tune/README	ModuleScript	d62faf1763caa6d957cca05596872831e80c09ee09c4eab6826441ffa11b7932
+source/Lanos/A-Chassis Tune/README/Units.luau	Lanos	A-Chassis Tune/README/Units	ModuleScript	8da061a9a480a769414ea663b8d32d705d0c5497a1be91599cf31b9bdd3505e1
+source/Lanos/A-Chassis Tune/README/CustomEngine.luau	Lanos	A-Chassis Tune/README/CustomEngine	ModuleScript	2b0f246225ad3efee7a8308c42e076d476ce39ea4c3eb1b02f5411b6fa5c4b74
+source/Lanos/A-Chassis Tune/A-Chassis Interface/Drive.client.luau	Lanos	A-Chassis Tune/A-Chassis Interface/Drive	LocalScript	bccb6bf363d00ba97362be55c261cc9cebc2735f6317fc6e555ca39a5481c174
+source/Lanos/A-Chassis Tune/Plugins/Aerodynamics.client.luau	Lanos	A-Chassis Tune/Plugins/Aerodynamics	LocalScript	acbb013e5b5aa253fba620eb4d29ce33bb7245204770c037fa361c2886c5db87
+source/Lanos/A-Chassis Tune/Plugins/Sounds.client.luau	Lanos	A-Chassis Tune/Plugins/Sounds	LocalScript	e0cd817c3e53c9be143214dd79618e05ea5c7d1c73644b5492c911965cfb3002
+source/Lanos/A-Chassis Tune/Plugins/Sounds/README.luau	Lanos	A-Chassis Tune/Plugins/Sounds/README	ModuleScript	b08f9c5d4285c47af68813d3d4d6fe86b158ea6c779f8ed7772f026ee3f5137e
+source/Lanos/A-Chassis Tune/Plugins/Sounds/Sounds/Server.server.luau	Lanos	A-Chassis Tune/Plugins/Sounds/Sounds/Server	Script	196f6f082600f5d5ddce33a7b0b7be33d8339bd3e27b5ed04181070455e6e4bf
+source/Lanos/A-Chassis Tune/Plugins/MSteer Camera/MSteerScript.client.luau	Lanos	A-Chassis Tune/Plugins/MSteer Camera/MSteerScript	LocalScript	fb782d4861c4e5b62b4ed7032e6dbff5a625fa48f37005b94af90320368e69e5
+source/Lanos/A-Chassis Tune/Plugins/Ignition/Ignition.client.luau	Lanos	A-Chassis Tune/Plugins/Ignition/Ignition	LocalScript	a87b0ba5f61ef24e34754eff7a3d0a0fce23fd1bad65c66462a0acdb1c4228e3
+source/GolfIV/A-Chassis Tune.luau	GolfIV	A-Chassis Tune	ModuleScript	7baa66787dcd91fac9a0b71efb513f22aef8767241a812c7574feea35526ebf5
+source/GolfIV/A-Chassis Tune/Initialize.server.luau	GolfIV	A-Chassis Tune/Initialize	Script	44fb217c217ccd1701c2fcbf6927031d461792737ea5730dbc2507759d5aad0b
+source/GolfIV/A-Chassis Tune/Initialize/MiscWeld.luau	GolfIV	A-Chassis Tune/Initialize/MiscWeld	ModuleScript	cffb99bd06bea6090dc769864f1bd04174413296d5906ea48f55435d9dff6e42
+source/GolfIV/A-Chassis Tune/README.luau	GolfIV	A-Chassis Tune/README	ModuleScript	d62faf1763caa6d957cca05596872831e80c09ee09c4eab6826441ffa11b7932
+source/GolfIV/A-Chassis Tune/README/Units.luau	GolfIV	A-Chassis Tune/README/Units	ModuleScript	8da061a9a480a769414ea663b8d32d705d0c5497a1be91599cf31b9bdd3505e1
+source/GolfIV/A-Chassis Tune/README/CustomEngine.luau	GolfIV	A-Chassis Tune/README/CustomEngine	ModuleScript	2b0f246225ad3efee7a8308c42e076d476ce39ea4c3eb1b02f5411b6fa5c4b74
+source/GolfIV/A-Chassis Tune/A-Chassis Interface/Drive.client.luau	GolfIV	A-Chassis Tune/A-Chassis Interface/Drive	LocalScript	bccb6bf363d00ba97362be55c261cc9cebc2735f6317fc6e555ca39a5481c174
+source/GolfIV/A-Chassis Tune/Plugins/Aerodynamics.client.luau	GolfIV	A-Chassis Tune/Plugins/Aerodynamics	LocalScript	acbb013e5b5aa253fba620eb4d29ce33bb7245204770c037fa361c2886c5db87
+source/GolfIV/A-Chassis Tune/Plugins/Sounds.client.luau	GolfIV	A-Chassis Tune/Plugins/Sounds	LocalScript	e0cd817c3e53c9be143214dd79618e05ea5c7d1c73644b5492c911965cfb3002
+source/GolfIV/A-Chassis Tune/Plugins/Sounds/README.luau	GolfIV	A-Chassis Tune/Plugins/Sounds/README	ModuleScript	b08f9c5d4285c47af68813d3d4d6fe86b158ea6c779f8ed7772f026ee3f5137e
+source/GolfIV/A-Chassis Tune/Plugins/Sounds/Sounds/Server.server.luau	GolfIV	A-Chassis Tune/Plugins/Sounds/Sounds/Server	Script	196f6f082600f5d5ddce33a7b0b7be33d8339bd3e27b5ed04181070455e6e4bf
+source/GolfIV/A-Chassis Tune/Plugins/MSteer Camera/MSteerScript.client.luau	GolfIV	A-Chassis Tune/Plugins/MSteer Camera/MSteerScript	LocalScript	fb782d4861c4e5b62b4ed7032e6dbff5a625fa48f37005b94af90320368e69e5
+source/GolfIV/A-Chassis Tune/Plugins/Ignition/Ignition.client.luau	GolfIV	A-Chassis Tune/Plugins/Ignition/Ignition	LocalScript	a87b0ba5f61ef24e34754eff7a3d0a0fce23fd1bad65c66462a0acdb1c4228e3
+source/BMWM5/A-Chassis Tune.luau	BMWM5	A-Chassis Tune	ModuleScript	db2a049e37ab0a51aa29278e04f4d728e6864fc29c106641f192cc0f28a67e42
+source/BMWM5/A-Chassis Tune/Initialize.server.luau	BMWM5	A-Chassis Tune/Initialize	Script	44fb217c217ccd1701c2fcbf6927031d461792737ea5730dbc2507759d5aad0b
+source/BMWM5/A-Chassis Tune/Initialize/MiscWeld.luau	BMWM5	A-Chassis Tune/Initialize/MiscWeld	ModuleScript	cffb99bd06bea6090dc769864f1bd04174413296d5906ea48f55435d9dff6e42
+source/BMWM5/A-Chassis Tune/README.luau	BMWM5	A-Chassis Tune/README	ModuleScript	d62faf1763caa6d957cca05596872831e80c09ee09c4eab6826441ffa11b7932
+source/BMWM5/A-Chassis Tune/README/Units.luau	BMWM5	A-Chassis Tune/README/Units	ModuleScript	8da061a9a480a769414ea663b8d32d705d0c5497a1be91599cf31b9bdd3505e1
+source/BMWM5/A-Chassis Tune/README/CustomEngine.luau	BMWM5	A-Chassis Tune/README/CustomEngine	ModuleScript	2b0f246225ad3efee7a8308c42e076d476ce39ea4c3eb1b02f5411b6fa5c4b74
+source/BMWM5/A-Chassis Tune/A-Chassis Interface/Drive.client.luau	BMWM5	A-Chassis Tune/A-Chassis Interface/Drive	LocalScript	bccb6bf363d00ba97362be55c261cc9cebc2735f6317fc6e555ca39a5481c174
+source/BMWM5/A-Chassis Tune/Plugins/Aerodynamics.client.luau	BMWM5	A-Chassis Tune/Plugins/Aerodynamics	LocalScript	acbb013e5b5aa253fba620eb4d29ce33bb7245204770c037fa361c2886c5db87
+source/BMWM5/A-Chassis Tune/Plugins/Sounds.client.luau	BMWM5	A-Chassis Tune/Plugins/Sounds	LocalScript	e0cd817c3e53c9be143214dd79618e05ea5c7d1c73644b5492c911965cfb3002
+source/BMWM5/A-Chassis Tune/Plugins/Sounds/README.luau	BMWM5	A-Chassis Tune/Plugins/Sounds/README	ModuleScript	b08f9c5d4285c47af68813d3d4d6fe86b158ea6c779f8ed7772f026ee3f5137e
+source/BMWM5/A-Chassis Tune/Plugins/Sounds/Sounds/Server.server.luau	BMWM5	A-Chassis Tune/Plugins/Sounds/Sounds/Server	Script	196f6f082600f5d5ddce33a7b0b7be33d8339bd3e27b5ed04181070455e6e4bf
+source/BMWM5/A-Chassis Tune/Plugins/MSteer Camera/MSteerScript.client.luau	BMWM5	A-Chassis Tune/Plugins/MSteer Camera/MSteerScript	LocalScript	fb782d4861c4e5b62b4ed7032e6dbff5a625fa48f37005b94af90320368e69e5
+source/BMWM5/A-Chassis Tune/Plugins/Ignition/Ignition.client.luau	BMWM5	A-Chassis Tune/Plugins/Ignition/Ignition	LocalScript	a87b0ba5f61ef24e34754eff7a3d0a0fce23fd1bad65c66462a0acdb1c4228e3
+source/G63/A-Chassis Tune.luau	G63	A-Chassis Tune	ModuleScript	ae7f0052ee4ca129650db5b07c314e13c8d6759e70b589ebf6905dad7282f143
+source/G63/A-Chassis Tune/Initialize.server.luau	G63	A-Chassis Tune/Initialize	Script	44fb217c217ccd1701c2fcbf6927031d461792737ea5730dbc2507759d5aad0b
+source/G63/A-Chassis Tune/Initialize/MiscWeld.luau	G63	A-Chassis Tune/Initialize/MiscWeld	ModuleScript	cffb99bd06bea6090dc769864f1bd04174413296d5906ea48f55435d9dff6e42
+source/G63/A-Chassis Tune/README.luau	G63	A-Chassis Tune/README	ModuleScript	d62faf1763caa6d957cca05596872831e80c09ee09c4eab6826441ffa11b7932
+source/G63/A-Chassis Tune/README/Units.luau	G63	A-Chassis Tune/README/Units	ModuleScript	8da061a9a480a769414ea663b8d32d705d0c5497a1be91599cf31b9bdd3505e1
+source/G63/A-Chassis Tune/README/CustomEngine.luau	G63	A-Chassis Tune/README/CustomEngine	ModuleScript	2b0f246225ad3efee7a8308c42e076d476ce39ea4c3eb1b02f5411b6fa5c4b74
+source/G63/A-Chassis Tune/A-Chassis Interface/Drive.client.luau	G63	A-Chassis Tune/A-Chassis Interface/Drive	LocalScript	bccb6bf363d00ba97362be55c261cc9cebc2735f6317fc6e555ca39a5481c174
+source/G63/A-Chassis Tune/Plugins/Aerodynamics.client.luau	G63	A-Chassis Tune/Plugins/Aerodynamics	LocalScript	acbb013e5b5aa253fba620eb4d29ce33bb7245204770c037fa361c2886c5db87
+source/G63/A-Chassis Tune/Plugins/Sounds.client.luau	G63	A-Chassis Tune/Plugins/Sounds	LocalScript	e0cd817c3e53c9be143214dd79618e05ea5c7d1c73644b5492c911965cfb3002
+source/G63/A-Chassis Tune/Plugins/Sounds/README.luau	G63	A-Chassis Tune/Plugins/Sounds/README	ModuleScript	b08f9c5d4285c47af68813d3d4d6fe86b158ea6c779f8ed7772f026ee3f5137e
+source/G63/A-Chassis Tune/Plugins/Sounds/Sounds/Server.server.luau	G63	A-Chassis Tune/Plugins/Sounds/Sounds/Server	Script	196f6f082600f5d5ddce33a7b0b7be33d8339bd3e27b5ed04181070455e6e4bf
+source/G63/A-Chassis Tune/Plugins/MSteer Camera/MSteerScript.client.luau	G63	A-Chassis Tune/Plugins/MSteer Camera/MSteerScript	LocalScript	fb782d4861c4e5b62b4ed7032e6dbff5a625fa48f37005b94af90320368e69e5
+source/G63/A-Chassis Tune/Plugins/Ignition/Ignition.client.luau	G63	A-Chassis Tune/Plugins/Ignition/Ignition	LocalScript	a87b0ba5f61ef24e34754eff7a3d0a0fce23fd1bad65c66462a0acdb1c4228e3
+source/Aventador/A-Chassis Tune.luau	Aventador	A-Chassis Tune	ModuleScript	1d7a186623b6926ae479611aecf0e30dbc15ebfc861577437c2eb813b0289ddf
+source/Aventador/A-Chassis Tune/Initialize.server.luau	Aventador	A-Chassis Tune/Initialize	Script	44fb217c217ccd1701c2fcbf6927031d461792737ea5730dbc2507759d5aad0b
+source/Aventador/A-Chassis Tune/Initialize/MiscWeld.luau	Aventador	A-Chassis Tune/Initialize/MiscWeld	ModuleScript	cffb99bd06bea6090dc769864f1bd04174413296d5906ea48f55435d9dff6e42
+source/Aventador/A-Chassis Tune/README.luau	Aventador	A-Chassis Tune/README	ModuleScript	d62faf1763caa6d957cca05596872831e80c09ee09c4eab6826441ffa11b7932
+source/Aventador/A-Chassis Tune/README/Units.luau	Aventador	A-Chassis Tune/README/Units	ModuleScript	8da061a9a480a769414ea663b8d32d705d0c5497a1be91599cf31b9bdd3505e1
+source/Aventador/A-Chassis Tune/README/CustomEngine.luau	Aventador	A-Chassis Tune/README/CustomEngine	ModuleScript	2b0f246225ad3efee7a8308c42e076d476ce39ea4c3eb1b02f5411b6fa5c4b74
+source/Aventador/A-Chassis Tune/A-Chassis Interface/Drive.client.luau	Aventador	A-Chassis Tune/A-Chassis Interface/Drive	LocalScript	bccb6bf363d00ba97362be55c261cc9cebc2735f6317fc6e555ca39a5481c174
+source/Aventador/A-Chassis Tune/Plugins/Aerodynamics.client.luau	Aventador	A-Chassis Tune/Plugins/Aerodynamics	LocalScript	acbb013e5b5aa253fba620eb4d29ce33bb7245204770c037fa361c2886c5db87
+source/Aventador/A-Chassis Tune/Plugins/Sounds.client.luau	Aventador	A-Chassis Tune/Plugins/Sounds	LocalScript	e0cd817c3e53c9be143214dd79618e05ea5c7d1c73644b5492c911965cfb3002
+source/Aventador/A-Chassis Tune/Plugins/Sounds/README.luau	Aventador	A-Chassis Tune/Plugins/Sounds/README	ModuleScript	b08f9c5d4285c47af68813d3d4d6fe86b158ea6c779f8ed7772f026ee3f5137e
+source/Aventador/A-Chassis Tune/Plugins/Sounds/Sounds/Server.server.luau	Aventador	A-Chassis Tune/Plugins/Sounds/Sounds/Server	Script	196f6f082600f5d5ddce33a7b0b7be33d8339bd3e27b5ed04181070455e6e4bf
+source/Aventador/A-Chassis Tune/Plugins/MSteer Camera/MSteerScript.client.luau	Aventador	A-Chassis Tune/Plugins/MSteer Camera/MSteerScript	LocalScript	fb782d4861c4e5b62b4ed7032e6dbff5a625fa48f37005b94af90320368e69e5
+source/Aventador/A-Chassis Tune/Plugins/Ignition/Ignition.client.luau	Aventador	A-Chassis Tune/Plugins/Ignition/Ignition	LocalScript	a87b0ba5f61ef24e34754eff7a3d0a0fce23fd1bad65c66462a0acdb1c4228e3
